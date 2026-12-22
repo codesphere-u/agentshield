@@ -48,7 +48,7 @@ dev = [
     "httpx>=0.29.0",
     "httpx2>=2.14.0",
     "ruff>=0.17.6",
-    "mypy>=2.4.1",
+    "mypy>=2.5.0",
 ]
 
 [project.scripts]
